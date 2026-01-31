@@ -142,7 +142,7 @@ button.addEventListener("click", addNewJoke);
 ``` 
 También cambia está línea en el README
 
-> Soy \[tu nombre\] y cambié esto en una branch.
+> Soy \[Paulina Ramirez Galindo\] y cambié esto en una branch.
 
 Hacemos commit y push a los cambios
 
